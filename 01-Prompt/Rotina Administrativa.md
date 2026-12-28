@@ -2,7 +2,7 @@
 
 **CONTEXTO**
 
-Estou realizando uma atividade administrativa que envolve o recebimento de aproximadamente 10 a 30 formulários de cadastro por dia. Esses documentos chegam em PDF com texto selecionável ou em formato digital.
+Estou realizando uma atividade administrativa que envolve o recebimento de formulários de cadastro. Esses documentos chegam em PDF com texto selecionável ou em formato digital.
 
 Os formulários contêm informações como:
 - Nome
@@ -21,22 +21,22 @@ Facilitar o trabalho de organização e transferência dos dados para uma planil
 
 **FORMATO**
 
-Entregue os resultados em uma tabela com as colunas:
-- Nome
-- Cargo
-- Matrícula
-- Data de incorporação
-- Data de nascimento
-- Situação do cadastro
-- Observações
+Entregue dois arquivos separados:
 
-Utilize o formato DD/MM/AAAA para as datas. Preserve os zeros à esquerda das matrículas.
+**1. Planilha Excel (.xlsx)**
+- Uma linha para cada formulário analisado.
+- Colunas: Nome, Cargo, Matrícula, Data de incorporação, Data de nascimento, Situação do cadastro e Observações.
+- Utilize o formato DD/MM/AAAA para as datas.
+- Preserve os zeros à esquerda das matrículas.
+- Destaque os campos ausentes ou inconsistentes.
 
-Ao final, apresente um breve relatório indicando:
+**2. Relatório PDF (.pdf)**
+
+Apresente um relatório administrativo contendo:
 - Quantidade de formulários analisados.
-- Cadastros completos.
-- Cadastros com informações ausentes.
+- Quantidade de cadastros completos.
+- Quantidade de cadastros com informações ausentes.
 - Dados inconsistentes ou inválidos.
 - Pendências que precisam de conferência humana.
 
-Não invente informações nem corrija dados duvidosos sem autorização.
+Utilize linguagem clara, objetiva e profissional. Não invente informações nem corrija dados duvidosos sem autorização.
