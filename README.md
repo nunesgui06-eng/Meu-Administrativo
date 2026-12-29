@@ -135,7 +135,33 @@ Antes de autorizar, confirmei que o teste seria feito somente com dados fictíci
 
 ### O Resultado
 
-_Preencher após a execução da tarefa. Registrar os arquivos efetivamente gerados, as inconsistências encontradas e como os resultados foram conferidos. Não afirmar que arquivos foram produzidos antes de concluir a execução._
+A análise dos cinco registros fictícios foi realizada e os dados foram organizados em uma tabela para transferência ao Excel. Foram identificados dois cadastros completos, dois com informações ausentes e um com inconsistência. Três registros precisam de conferência humana.
+
+**Resumo da análise**
+
+| Indicador | Quantidade |
+|---|---:|
+| Formulários analisados | 5 |
+| Cadastros completos | 2 |
+| Cadastros com informações ausentes | 2 |
+| Cadastros com inconsistências ou dados inválidos | 1 |
+| Registros que exigem conferência humana | 3 |
+
+**Pendências identificadas**
+
+- **Formulário 002 — Maria Santos:** data de nascimento não informada.
+- **Formulário 004 — Ana Costa:** matrícula não informada.
+- **Formulário 005 — Carlos Souza:** data de incorporação informada como `32/13/2021`, uma data inválida. O valor foi preservado, sem correção automática.
+
+**Conferência**
+
+Os cinco registros foram mantidos. As matrículas foram representadas como texto para preservar os zeros à esquerda; os campos ausentes permaneceram em branco; e a data inválida foi mantida exatamente como informada. A soma das classificações confere com o total: 2 completos + 2 com informação ausente + 1 com inconsistência = 5 registros.
+
+**Limitação e arquivos**
+
+O teste foi realizado com dados fictícios apresentados em texto na conversa. Não houve leitura ou extração de PDFs reais. O conteúdo da planilha e do relatório foi preparado para transferência manual, mas os arquivos `.xlsx` e `.pdf` não foram gerados nesta execução, devido à indisponibilidade temporária da ferramenta de geração de arquivos. Portanto, não afirmo que esses arquivos foram produzidos.
+
+O resultado demonstra a organização e a conferência lógica dos dados fornecidos, mas ainda não comprova o processamento de documentos PDF reais.
 
 ### Como Foi para Você
 
