@@ -165,4 +165,10 @@ O resultado demonstra a organização e a conferência lógica dos dados forneci
 
 ### Como Foi para Você
 
-_Preencher após concluir o teste e avaliar a experiência: o que funcionou, quais limitações foram encontradas e como a IA pode ajudar nessa rotina._
+Esta foi minha primeira experiência realizando uma tarefa tão aprofundada com ferramentas de IA, e fiquei impressionado com o quanto elas podem contribuir para melhorar meu trabalho e até mesmo minha vida pessoal.
+
+Ao mesmo tempo, percebi que ainda tenho muito a aprender. Nunca havia utilizado o GitHub, e essa foi uma das partes mais difíceis do projeto, pois tive dificuldade para entender e me localizar na plataforma. A IA me ajudou bastante durante esse processo, mas também precisei estudar e buscar conhecimento para conseguir avançar.
+
+Ao final do projeto, tive uma limitação relacionada à ferramenta utilizada para gerar os arquivos Excel e PDF, devido ao limite de uso disponível. Apesar disso, consegui realizar a análise dos dados fictícios e documentar os resultados.
+
+Pretendo continuar estudando e me aprimorando por meio de novos cursos e experiências nessa área, pois percebi que a inteligência artificial ainda tem muito a oferecer e pode abrir diversas oportunidades.
